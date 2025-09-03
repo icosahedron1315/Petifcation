@@ -10,9 +10,6 @@
     </graphicData>
     <uiIconScale>1.1</uiIconScale>
     <techLevel>Neolithic</techLevel>
-    <weaponTags>
-      <li>NeolithicMeleeBasic</li>
-    </weaponTags>
     <weaponClasses>
       <li>Neolithic</li>
     </weaponClasses>
@@ -58,9 +55,6 @@
     </graphicData>
     <uiIconScale>1.1</uiIconScale>
     <techLevel>Neolithic</techLevel>
-    <weaponTags>
-      <li>NeolithicMeleeBasic</li>
-    </weaponTags>
     <weaponClasses>
       <li>Neolithic</li>
     </weaponClasses>
@@ -106,9 +100,6 @@
     </graphicData>
     <uiIconScale>1.1</uiIconScale>
     <techLevel>Neolithic</techLevel>
-    <weaponTags>
-      <li>NeolithicMeleeBasic</li>
-    </weaponTags>
     <weaponClasses>
       <li>Neolithic</li>
     </weaponClasses>
@@ -154,9 +145,6 @@
     </graphicData>
     <uiIconScale>1.1</uiIconScale>
     <techLevel>Neolithic</techLevel>
-    <weaponTags>
-      <li>NeolithicMeleeBasic</li>
-    </weaponTags>
     <weaponClasses>
       <li>Neolithic</li>
     </weaponClasses>
@@ -202,9 +190,6 @@
     </graphicData>
     <uiIconScale>1.1</uiIconScale>
     <techLevel>Neolithic</techLevel>
-    <weaponTags>
-      <li>NeolithicMeleeBasic</li>
-    </weaponTags>
     <weaponClasses>
       <li>Neolithic</li>
     </weaponClasses>

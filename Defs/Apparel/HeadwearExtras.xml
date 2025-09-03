@@ -185,9 +185,6 @@
         <li>FullHead</li>
       </bodyPartGroups>
       <wornGraphicPath>Apearal/Dog/DogMask/DogMask</wornGraphicPath>
-      <tags>
-        <li>IndustrialBasic</li>
-      </tags>
       <forceEyesVisibleForRotations>
         <li>1</li>
         <li>2</li>
@@ -251,9 +248,7 @@
         <li>FullHead</li>
       </bodyPartGroups>
       <wornGraphicPath>Apearal/Dog/DogMaskF/DogMaskF</wornGraphicPath>
-      <tags>
-        <li>IndustrialBasic</li>
-      </tags>
+
       <forceEyesVisibleForRotations>
         <li>1</li>
         <li>2</li>
@@ -417,9 +412,7 @@
       <layers>
         <li>Overhead</li>
       </layers>
-      <tags>
-        <li>IndustrialBasic</li>
-      </tags>
+
     </apparel>
         <comps>
       <li Class="CompProperties_CauseHediff_Apparel">
